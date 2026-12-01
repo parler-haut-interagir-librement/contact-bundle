@@ -1,8 +1,33 @@
 # Changelog
 
+[Français](CHANGELOG.fr.md)
+
 All notable changes to `phil/contact-bundle` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
+
+## 0.2.0-alpha - 2026-12-01
+
+### Added
+
+- A property typed `ContactCard` maps to `phil_contact`, so that its `#[ORM\Column]` names no type: the bundle adds its
+  class to the shared typed field mapper `phil.doctrine.typed_field_mapper`, chained after the application's, once the
+  type is registered. A column that names its `type` keeps it.
+
+### Changed
+
+- Requires `phil/url-bundle` 0.2, the minor version published on 2026-12-01, and no earlier one.
+
+### Security
+
+- Requires `phil/instant-messenger-bundle` 0.1.1-alpha, which no longer accepts the vulnerable versions of its own
+  dependencies; earlier versions are no longer accepted.
+- Requires `phil/contact` 0.1.1-alpha, which no longer accepts the vulnerable versions of its own dependencies; earlier
+  versions are no longer accepted.
+- Requires `phil/phone-bundle` 0.2, the minor version published on 2026-12-01: 0.1.1-alpha and earlier, whose
+  `PhoneNumberTransformer` wrote the number typed in its messages until 0.1.2-alpha, are no longer accepted.
+- Requires `phil/phone` 0.1.2-alpha, which no longer writes the number typed in the messages of its exceptions; earlier
+  versions are no longer accepted.
 
 ## 0.1.1-alpha - 2026-11-25
 
