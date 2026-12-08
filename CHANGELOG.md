@@ -6,6 +6,20 @@ All notable changes to `phil/contact-bundle` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.2.1-alpha - 2026-12-08
+
+### Security
+
+- Requires `phil/contact` 0.1.2-alpha, which no longer copies a refused email address into its messages, and checks it
+  with `phil/email-address`; earlier versions are no longer accepted.
+- Requires `phil/instant-messenger-bundle` 0.1.2-alpha, which no longer accepts the versions of `phil/instant-messenger`
+  before its security fix; earlier versions are no longer accepted.
+
+### Changed
+
+- The development requirements take `phil/url` 0.1.6-alpha, released beside this version; earlier versions are no longer
+  accepted.
+
 ## 0.2.0-alpha - 2026-12-01
 
 ### Added

@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=0cf1fd8219be4a59fc4fcfc57b9ff66a085acc067f00518ac0e9515119b3570f -->
+<!-- phil-dev source-sha256=046bfd4582aac9f6a365acdc76c986604be0672f266e0115b85e6e0d4aab86e4 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -9,7 +9,21 @@ Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachang
 
 ## Non publié
 
-La prochaine version est la 0.2.0-alpha.
+La prochaine version est la 0.2.1-alpha.
+
+### Sécurité
+
+- Exige `phil/contact` 0.1.2-alpha, qui ne copie plus une adresse électronique refusée dans ses messages, et la vérifie
+  avec `phil/email-address` ; les versions antérieures ne sont plus acceptées.
+- Exige `phil/instant-messenger-bundle` 0.1.2-alpha, qui n'accepte plus les versions de `phil/instant-messenger`
+  antérieures à son correctif de sécurité ; les versions antérieures ne sont plus acceptées.
+
+### Modifié
+
+- Les prérequis de développement prennent `phil/url` 0.1.6-alpha, publiée en même temps que cette version ; les versions
+  antérieures ne sont plus acceptées.
+
+## 0.2.0-alpha - 2026-12-01
 
 ### Ajouté
 
