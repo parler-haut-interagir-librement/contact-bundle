@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=046bfd4582aac9f6a365acdc76c986604be0672f266e0115b85e6e0d4aab86e4 -->
+<!-- phil-dev source-sha256=42efd788bf240484aae7edf51311db4f87acc8e433a00bb4bf31ea749f1c5747 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -7,9 +7,26 @@ Tous les changements notables de `phil/contact-bundle` sont consignés dans ce f
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
 
-## Non publié
+## 0.2.2-alpha - 2026-12-16
 
-La prochaine version est la 0.2.1-alpha.
+### Modifié
+
+- Les dépendances de développement prennent `phil/url` 0.2, la version mineure publiée le 2026-12-15, et aucune plus
+  ancienne.
+
+### Sécurité
+
+- Exige `symfony/form` en 8.2.2 : les versions de sécurité de Symfony du 2026-12-16 corrigent les avis sur les versions
+  antérieures, qui ne sont plus acceptées. Les avis corrigés : `symfony/form` `CVE-2026-151734` et `CVE-2026-149616`.
+- Exige `phil/instant-messenger-bundle` 0.1.3-alpha, sa dernière version de sécurité ; les versions antérieures ne sont
+  plus acceptées.
+- Exige `phil/phone-bundle` 0.2.1-alpha, sa dernière version de sécurité ; les versions antérieures ne sont plus
+  acceptées.
+- Exige `phil/url-bundle` 0.2.1-alpha, sa dernière version de sécurité ; les versions antérieures ne sont plus
+  acceptées.
+- Exige `phil/contact` 0.1.3-alpha, sa dernière version de sécurité ; les versions antérieures ne sont plus acceptées.
+
+## 0.2.1-alpha - 2026-12-08
 
 ### Sécurité
 
