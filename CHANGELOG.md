@@ -6,6 +6,23 @@ All notable changes to `phil/contact-bundle` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.2.4-alpha - 2026-12-22
+
+### Changed
+
+- The development requirements take `phil/structured-data` 0.2, the minor version published on 2026-12-18, and no
+  earlier one.
+
+### Security
+
+- Refuses `twig/twig` before 3.32.1 when installed: the security release of Twig of 2026-12-21 fixes the advisories on
+  the earlier versions, which are no longer accepted. The advisories fixed: `CVE-2026-156287` (high), `CVE-2026-156288`,
+  `CVE-2026-156285` and `CVE-2026-156286`.
+- Requires `phil/instant-messenger-bundle` 0.1.5-alpha, its latest security release; earlier versions are no longer
+  accepted.
+- Requires `phil/phone-bundle` 0.2.2-alpha, its latest security release; earlier versions are no longer accepted.
+- Requires `phil/url-bundle` 0.4.0-alpha, its latest security release; earlier versions are no longer accepted.
+
 ## 0.2.3-alpha - 2026-12-18
 
 ### Changed
